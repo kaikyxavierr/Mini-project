@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mapa Mental — ADS | UNIASSELVI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ░░ PARTICLES CANVAS ░░ -->
+  <canvas id="particles"></canvas>
+
+  <!-- ░░ HEADER ░░ -->
+  <header>
+    <div class="badge">◈ Mapa Mental — UNIASSELVI</div>
+    <h1>Análise e Desenvolvimento<br><span>de Sistemas</span></h1>
+    <p class="subtitle">Explore as áreas de atuação do profissional de ADS</p>
+    <div class="header-line"></div>
+  </header>
+
+  <!-- ░░ HINT ░░ -->
+  <p class="hint">💡 Clique em qualquer área para ver detalhes <span class="hint-arrow">→</span></p>
+
+  <!-- ░░ SEARCH BAR ░░ -->
+  <div class="search-wrap">
+    <input type="text" id="search" placeholder="🔍  Buscar área ou tecnologia..." autocomplete="off" />
+    <span id="search-clear" class="search-clear" style="display:none">✕</span>
+  </div>
+
+  <!-- ░░ MIND MAP ░░ -->
+  <div id="map-wrap">
+    <svg id="map-svg"></svg>
+  </div>
+
+  <!-- ░░ MODAL ░░ -->
+  <div id="overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div id="modal">
+      <button id="modal-close" aria-label="Fechar">✕</button>
+      <div id="modal-chip"></div>
+      <h2 id="modal-title"></h2>
+      <p id="modal-area"></p>
+      <p id="modal-desc"></p>
+      <div id="modal-skills">
+        <h4>Tecnologias &amp; Habilidades</h4>
+        <div class="skill-list" id="skill-list"></div>
+      </div>
+      <div id="modal-sub">
+        <h4>Sub-áreas</h4>
+        <div class="sub-list" id="sub-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ░░ TOAST ░░ -->
+  <div id="toast"></div>
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer>
+    <div class="footer-inner">
+      <span>Aluno: <strong>Kaiky</strong></span>
+      <span class="sep">|</span>
+      <span>Análise e Desenvolvimento de Sistemas</span>
+      <span class="sep">|</span>
+      <span><strong>UNIASSELVI</strong></span>
+    </div>
+    <p class="footer-sub">© 2025 — Mapa Mental Interativo</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
